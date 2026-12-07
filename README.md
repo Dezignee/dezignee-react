@@ -1,6 +1,6 @@
 # @dezignee/react
 
-React component that embeds the Dezignee document editor in your product. It wraps the `dezignee-plugin` SDK: it mounts the editor, tears it down when your component unmounts, and keeps the editor in step with your props.
+React component that adds the Dezignee AI email builder to your app. Your users describe an email, LinkedIn post or PDF, the AI builds it on their brand, and they refine it by hand. It wraps the `dezignee-plugin` SDK: it mounts the editor, tears it down when your component unmounts, and keeps the editor in step with your props.
 
 ```sh
 npm install @dezignee/react
